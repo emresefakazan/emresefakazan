@@ -27,5 +27,4 @@ Python Developer | Web & Data Scraping Enthusiast |
 ---
 
 
-✅ Deepening async scraping knowledge  
 
