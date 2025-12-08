@@ -19,8 +19,7 @@ I enjoy building reliable, high-performance scraping systems and clean Python ba
 ✅ Selenium  
 ✅ Playwright  
 ✅ Pandas & NumPy  
-✅ FastAPI  
-✅ Flask  
+  
 
 ---
 
