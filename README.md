@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Emre S. Kazan 👋
 
-<!--
-**emresefakazan/emresefakazan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer | Web & Data Scraping Enthusiast |
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech Stack
+
+✅ Python  
+✅ Scrapy  
+✅ BeautifulSoup4  
+✅ Requests  
+✅ Selenium  
+✅ Playwright  
+✅ Pandas & NumPy  
+
+
+---
+
+## 🌐 Web & Data Scraping
+
+✅ E-commerce & product data scraping  
+✅ Infinite scrolling pages  
+✅ JS-heavy pages with dynamic content  
+✅ Data cleaning, CSV/JSON export  
+
+---
+
+
+✅ Deepening async scraping knowledge  
+
