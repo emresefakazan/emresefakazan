@@ -33,5 +33,4 @@ I enjoy building reliable, high-performance scraping systems and clean Python ba
 
 
 
-## 🌐 Connect
-[LinkedIn](https://www.linkedin.com/in/emre-sefa-k-844300303/)
+
