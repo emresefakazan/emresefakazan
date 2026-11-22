@@ -1,5 +1,5 @@
 # 👨🏻‍💻 About Me
-Hi, I'm Emre S. Kazan, a Python Developer focused on backend development and web scraping.  
+Hi, I'm Emre S. Kazan, a Python Developer focused on backend development , web scraping and AI.  
 I enjoy building reliable, high-performance scraping systems and clean Python backends to automate tasks and process data efficiently.
 
 ---
