@@ -1,5 +1,5 @@
 # 👨🏻‍💻 About Me
-Hi, I'm Emre S. Kazan — a **Python Developer & Cybersecurity Researcher** specializing in web scraping, offensive security, and custom automation.  
+Hi, I'm Emre Sefa Kazan , a **Python Developer & Cybersecurity Researcher** specializing in web scraping, offensive security, and custom automation.  
 I build reliable, high-performance data extraction pipelines and leverage that exact same web architecture expertise for **Bug Bounty hunting, web pentesting, and CTF challenges**.
 
 ---
