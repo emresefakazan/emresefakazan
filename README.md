@@ -1,36 +1,37 @@
 # 👨🏻‍💻 About Me
-Hi, I'm Emre S. Kazan, a Python Developer focused on backend development , web scraping and AI.  
-I enjoy building reliable, high-performance scraping systems and clean Python backends to automate tasks and process data efficiently.
+Hi, I'm Emre S. Kazan — a **Python Developer & Cybersecurity Researcher** specializing in web scraping, offensive security, and custom automation.  
+I build reliable, high-performance data extraction pipelines and leverage that exact same web architecture expertise for **Bug Bounty hunting, web pentesting, and CTF challenges**.
 
 ---
 
-## 🕸️ Expertise
-- **Web Scraping & Data Extraction**: Building scrapers for e-commerce, infinite scroll pages, JS-heavy sites, and authentication-protected dashboards.  
-- **Data Processing & Analysis**: Cleaning, structuring, and exporting data using Pandas and NumPy.  
-- **Automation**: Automating repetitive tasks with Python, Selenium, and Playwright.
+## ⚡ Core Expertise
+- **Web Scraping & Data Extraction**: Building scalable scrapers for e-commerce, infinite-scroll pages, JS-heavy sites, and auth-protected dashboards.
+- **Offensive Security & Bug Bounty**: Hunting OWASP Top 10 vulnerabilities, authentication bypasses, IDORs, and business logic flaws on real-world web targets.
+- **Security Automation & Recon**: Writing custom Python scripts to automate attack surface discovery, recon, and vulnerability scanning.
+- **Capture The Flag (CTF)**: Actively competing in CTF challenges to sharpen offensive exploitation, web security, and reverse engineering skills.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Tech & Security Stack
+**Python & Scraping (Core):**  
 ✅ Python  
-✅ Scrapy  
-✅ BeautifulSoup4  
+✅ Scrapy & BeautifulSoup4  
+✅ Playwright & Selenium  
 ✅ Requests  
-✅ Selenium  
-✅ Playwright  
 ✅ Pandas & NumPy  
-  
+
+**Security & Recon:**  
+✅ Web Application Pentesting  
+✅ Bug Bounty & CTF Methodologies  
+✅ Burp Suite & OWASP Top 10  
+✅ Custom Recon Scripting  
 
 ---
 
-## 🌐 Web & Data Scraping Highlights
-✅ E-commerce product and price tracking  
-✅ Dynamic JS-heavy pages scraping  
-✅ Infinite scrolling and pagination handling  
-✅ Data cleaning & CSV/JSON export  
+## 🚀 Project Highlights
+✅ High-volume e-commerce scraping & dynamic JS-heavy data extraction  
+✅ Custom Python reconnaissance & attack surface automation tools  
+✅ Web application security testing, Bug Bounty hunting & CTF write-ups  
+✅ Automated data cleaning & structured export pipelines (CSV/JSON)  
 
 ---
-
-
-
-
